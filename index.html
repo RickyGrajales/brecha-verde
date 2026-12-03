@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brecha Verde — Residuos sólidos y reciclaje en Cali</title>
+  <meta name="description" content="Blog de investigación sobre la generación y el aprovechamiento de residuos sólidos en Santiago de Cali (2024). Introducción a la Ingeniería, UNIAJC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;0,9..144,750;1,9..144,600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+
+  <!-- ========== Barra superior (móvil) ========== -->
+  <div class="topbar">
+    <a href="#inicio">Brecha Verde</a>
+    <button id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Índice ☰</button>
+  </div>
+  <div class="scrim" id="scrim"></div>
+
+  <!-- ========== Índice lateral ========== -->
+  <aside class="sidebar" id="sidebar" aria-label="Índice del blog">
+    <a class="brand" href="#inicio">
+      <small>Blog de investigación</small>
+      <strong>Brecha Verde</strong>
+    </a>
+    <nav>
+      <ol class="toc">
+        <li><a href="#presentacion"><span class="n">1</span>Presentación</a></li>
+        <li><a href="#problema"><span class="n">2</span>Planteamiento del problema</a></li>
+        <li><a href="#justificacion"><span class="n">3</span>Justificación</a></li>
+        <li><a href="#objetivos"><span class="n">4</span>Objetivos</a></li>
+        <li><a href="#marco"><span class="n">5</span>Marco teórico</a></li>
+        <li><a href="#metodologia"><span class="n">6</span>Metodología</a></li>
+        <li><a href="#evidencias"><span class="n">7</span>Desarrollo y evidencias</a></li>
+        <li><a href="#resultados"><span class="n">8</span>Resultados y análisis</a></li>
+        <li><a href="#conclusiones"><span class="n">9</span>Conclusiones y propuestas</a></li>
+        <li><a href="#bibliografia"><span class="n">10</span>Bibliografía</a></li>
+        <li><a href="#comentarios"><span class="n">✦</span>Espacio de interacción</a></li>
+      </ol>
+    </nav>
+    <div class="sidebar-foot">
+      Introducción a la Ingeniería<br>
+      Grupo B141A · Equipo 8<br>
+      UNIAJC · 2026
+    </div>
+  </aside>
+
+  <main id="inicio">
+
+    <!-- ========== NOMBRE DEL BLOG ========== -->
+    <header class="hero">
+      <div class="wide hero-grid">
+        <div>
+          <div class="eyebrow">Santiago de Cali · Datos 2024</div>
+          <h1>Brecha <em>Verde</em></h1>
+          <p class="lead">Lo que Cali genera, lo que aprovecha y lo que todavía no logra recuperar: una investigación sobre residuos sólidos y reciclaje.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#resultados">Ver los resultados</a>
+            <a class="btn ghost" href="#evidencias">Ver las evidencias</a>
+          </div>
+        </div>
+        <div class="statbox" aria-label="Dato principal">
+          <div class="big"><span data-count="7.48">7,48</span> %</div>
+          <p>de los 649.006 t de residuos generados en Cali en 2024 fueron aprovechados mediante reciclaje (Cali Cómo Vamos, 2025, p. 16).</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========== 1. PRESENTACIÓN ========== -->
+    <section class="block" id="presentacion">
+      <div class="wrap">
+        <span class="sec-num">1 · Presentación</span>
+        <h2>Sobre este blog</h2>
+        <p>Este blog documenta, paso a paso, una investigación que aplica el método científico al manejo y aprovechamiento de residuos sólidos en Santiago de Cali. Compara la cantidad de residuos generados con la que logra aprovecharse mediante reciclaje, distingue las cifras publicadas de los cálculos del equipo e incluye el registro de una observación de campo.</p>
+
+        <h3>Autores</h3>
+        <ul class="authors">
+          <li>Luis Enrique Grajales</li>
+          <li>Luis Miguel Satizabal</li>
+          <li>Tilzan Viviana Colorado</li>
+          <li>Jaminton Kamilo Montilla</li>
+        </ul>
+
+        <div class="ident">
+          <img src="img/logo-uniajc.png" alt="Logo de la Institución Universitaria Antonio José Camacho">
+          <dl>
+            <dt>Institución</dt><dd>Institución Universitaria Antonio José Camacho</dd>
+            <dt>Facultad</dt><dd>Facultad de Ingenierías</dd>
+            <dt>Programa</dt><dd>Ingeniería en Sistemas</dd>
+            <dt>Asignatura</dt><dd>Introducción a la Ingeniería</dd>
+            <dt>Grupo</dt><dd>B141A, equipo 8</dd>
+            <dt>Docente</dt><dd>Dircey Soraya Mosquera Cuesta</dd>
+            <dt>Fecha</dt><dd>3 de diciembre de 2026</dd>
+          </dl>
+        </div>
+
+        <h3>Propósito de la investigación</h3>
+        <p>Analizar la relación entre los residuos sólidos generados y su aprovechamiento en Cali durante 2024, y reunir argumentos para fortalecer la separación en la fuente, la educación ambiental y las acciones de recuperación de puntos críticos.</p>
+
+        <h3>Resumen</h3>
+        <p>La investigación analiza el manejo de residuos sólidos en Santiago de Cali, con énfasis en la diferencia entre la cantidad de residuos generados y la cantidad que logra aprovecharse mediante reciclaje. Según Cali Cómo Vamos (2025), durante 2024 se generaron 649.006 toneladas de residuos sólidos y se aprovecharon 48.525 toneladas, equivalentes al 7,48 %. A partir de estos datos se calcula que 600.481 toneladas, aproximadamente el 92,52 %, no fueron reportadas como aprovechadas.</p>
+        <p><em>Palabras clave:</em> método científico, residuos sólidos, reciclaje, aprovechamiento, Cali.</p>
+      </div>
+    </section>
+
+    <!-- ========== 2. PLANTEAMIENTO DEL PROBLEMA ========== -->
+    <section class="block" id="problema">
+      <div class="wrap">
+        <span class="sec-num">2 · Planteamiento del problema</span>
+        <h2>Mucho residuo, poco aprovechamiento</h2>
+
+        <h3>Contexto</h3>
+        <p>La generación de residuos sólidos es una situación cotidiana de las ciudades. En Cali, los residuos domiciliarios y comerciales requieren recolección, separación, transporte y disposición o aprovechamiento. Cuando los materiales reciclables se mezclan con residuos ordinarios o se depositan en lugares no autorizados, se dificulta su recuperación y pueden aparecer impactos sobre el espacio público, el ambiente y la salud.</p>
+        <p>Cali Cómo Vamos (2025, p. 16) reportó que en 2024 la ciudad generó 649.006 toneladas de residuos sólidos y aprovechó 48.525 toneladas, equivalentes al 7,48 % del total. La Alcaldía de Santiago de Cali (2025) informó en marzo sobre la intervención de cuatro puntos de arrojo clandestino en el corredor de la calle 25, en las comunas 3 y 4. Allí se encontraron residuos de construcción y demolición, residuos voluminosos y residuos mixtos.</p>
+        <p>El diagnóstico distrital de salud ya había documentado un inventario de puntos críticos por manejo inadecuado de residuos sólidos en 2023 (Díaz Rivadeneira et al., 2024, p. 17).</p>
+
+        <h3>Situación problemática</h3>
+        <p>Frente al volumen total de residuos generados en Cali, la proporción reportada como aprovechada mediante reciclaje continúa siendo reducida. La diferencia entre los residuos generados y los aprovechados indica que existe una oportunidad importante para mejorar la separación en la fuente, la recuperación de materiales y la disposición adecuada.</p>
+        <p>El caso se delimita a Santiago de Cali y utiliza como referencia cuantitativa el año 2024 (Cali Cómo Vamos, 2025, p. 16). La intervención institucional en el corredor de la calle 25, documentada en marzo del año siguiente, se utiliza como evidencia complementaria (Alcaldía de Santiago de Cali, 2025).</p>
+
+        <div class="question">
+          <small>Pregunta de investigación</small>
+          ¿Qué relación existe entre la cantidad de residuos sólidos generados y el nivel de aprovechamiento mediante reciclaje en Santiago de Cali durante el año 2024?
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. JUSTIFICACIÓN ========== -->
+    <section class="block" id="justificacion">
+      <div class="wrap">
+        <span class="sec-num">3 · Justificación</span>
+        <h2>Por qué importa investigarlo</h2>
+        <p>Esta investigación es importante porque el manejo de residuos afecta la limpieza urbana, el uso del espacio público y la protección ambiental. Aplicar el método científico permite pasar de una percepción general —que en la ciudad se generan muchos residuos— a una revisión de datos concretos, calcular proporciones e identificar oportunidades de mejora.</p>
+        <p>El tema también se relaciona con la ingeniería, porque requiere analizar procesos de recolección, clasificación, aprovechamiento y disposición final para proponer soluciones eficientes.</p>
+      </div>
+    </section>
+
+    <!-- ========== 4. OBJETIVOS ========== -->
+    <section class="block" id="objetivos">
+      <div class="wrap">
+        <span class="sec-num">4 · Objetivos</span>
+        <h2>Qué queremos lograr</h2>
+        <div class="card" style="margin-bottom:1.4em">
+          <span class="tag">Objetivo general</span>
+          <p>Analizar, mediante el método científico y fuentes públicas, la relación entre la generación de residuos sólidos y su aprovechamiento en Santiago de Cali durante 2024.</p>
+        </div>
+        <h3 style="margin-top:0">Objetivos específicos</h3>
+        <ol class="steps">
+          <li>Identificar evidencias documentadas sobre la generación y el aprovechamiento de residuos sólidos en Cali.</li>
+          <li>Calcular el porcentaje de residuos aprovechados y sin aprovechamiento reportado a partir de los datos publicados.</li>
+          <li>Contrastar la hipótesis con los resultados disponibles y proponer recomendaciones para mejorar la separación y el aprovechamiento.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 5. MARCO TEÓRICO ========== -->
+    <section class="block" id="marco">
+      <div class="wrap">
+        <span class="sec-num">5 · Marco teórico</span>
+        <h2>Conceptos, antecedentes y fuentes</h2>
+        <p class="sec-intro">Las ideas que sostienen el estudio provienen de las tres fuentes institucionales consultadas. Aquí se reúnen los conceptos tal como se usan en la investigación, los antecedentes y la hipótesis con sus variables.</p>
+
+        <h3>Conceptos clave</h3>
+        <div class="cards">
+          <div class="card">
+            <span class="tag">Concepto</span>
+            <h3>Aprovechamiento</h3>
+            <p>Proporción de los residuos generados que se recupera mediante reciclaje. En el estudio se mide en toneladas y como porcentaje del total generado.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Concepto</span>
+            <h3>Separación en la fuente</h3>
+            <p>La separación y la clasificación permiten que los materiales reciclables ingresen a los procesos de recuperación (Cali Cómo Vamos, 2025, p. 16).</p>
+          </div>
+          <div class="card">
+            <span class="tag">Concepto</span>
+            <h3>Punto crítico de arrojo clandestino</h3>
+            <p>Lugar donde los residuos se depositan en sitios no autorizados. En la calle 25 se hallaron residuos de construcción y demolición, voluminosos y mixtos (Alcaldía de Santiago de Cali, 2025).</p>
+          </div>
+        </div>
+
+        <h3>Antecedentes</h3>
+        <ul class="ticks">
+          <li><strong>Díaz Rivadeneira et al. (2024, p. 17):</strong> el diagnóstico distrital de salud documentó un inventario de puntos críticos por manejo inadecuado de residuos sólidos en 2023.</li>
+          <li><strong>Cali Cómo Vamos (2025, p. 16):</strong> en 2024 se generaron 649.006 t de residuos y se aprovecharon 48.525 t (7,48 %).</li>
+          <li><strong>Alcaldía de Santiago de Cali (2025):</strong> el 17 de marzo informó la recuperación de cuatro puntos críticos de arrojo clandestino en el corredor de la calle 25, entre las comunas 3 y 4, con participación de empresas prestadoras del servicio de aseo y entidades distritales.</li>
+        </ul>
+
+        <h3>Hipótesis</h3>
+        <div class="callout">
+          <strong>Si… entonces… porque…</strong>
+          Si se fortalece la separación de residuos en la fuente y la recuperación de materiales reciclables en Santiago de Cali, entonces aumentará la proporción de residuos aprovechados, porque los materiales reciclables podrán identificarse y recuperarse antes de mezclarse con los residuos ordinarios.
+        </div>
+        <p>El estudio documental permite identificar la magnitud de la brecha. Para establecer una relación causal se necesitarían mediciones que comparen distintos niveles de separación.</p>
+
+        <h3>Variables</h3>
+        <figure class="apa">
+          <p class="label">Tabla 1</p>
+          <p class="title">Variables e indicadores del estudio</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Variable</th><th>Tipo</th><th>¿Cómo se mide?</th></tr></thead>
+              <tbody>
+                <tr><td>Cantidad total de residuos sólidos generados</td><td>Independiente o explicativa</td><td>Toneladas reportadas para Cali durante 2024.</td></tr>
+                <tr><td>Cantidad y porcentaje de residuos aprovechados</td><td>Dependiente</td><td>Toneladas aprovechadas y porcentaje frente al total generado.</td></tr>
+                <tr><td>Año de medición y cobertura geográfica</td><td>Control</td><td>Se mantiene el año 2024 y el ámbito de Santiago de Cali.</td></tr>
+                <tr><td>Separación en la fuente, rutas de recolección y participación ciudadana</td><td>Factores que pueden influir</td><td>Se describen en las fuentes documentales. Su observación local queda pendiente.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== 6. METODOLOGÍA ========== -->
+    <section class="block" id="metodologia">
+      <div class="wrap">
+        <span class="sec-num">6 · Metodología</span>
+        <h2>Cómo lo investigamos</h2>
+
+        <h3>Tipo y enfoque de investigación</h3>
+        <p>El estudio es <strong>descriptivo</strong> porque caracteriza la generación y el aprovechamiento de residuos, <strong>documental</strong> porque utiliza publicaciones institucionales y <strong>cuantitativo</strong> porque organiza cifras y calcula porcentajes. Este diseño permite describir la relación entre las variables, sin establecer causalidad.</p>
+
+        <h3>Lugar, población y muestra</h3>
+        <figure class="apa">
+          <p class="label">Tabla 2</p>
+          <p class="title">Delimitación de la investigación</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Elemento</th><th>Definición</th></tr></thead>
+              <tbody>
+                <tr><td>Lugar</td><td>Santiago de Cali, Valle del Cauca, Colombia.</td></tr>
+                <tr><td>Población de referencia</td><td>Residuos sólidos generados en el distrito durante 2024, según la fuente consultada.</td></tr>
+                <tr><td>Unidad de análisis</td><td>Toneladas de residuos generados y toneladas de residuos aprovechados.</td></tr>
+                <tr><td>Muestra documental</td><td>Datos agregados de 2024 publicados por Cali Cómo Vamos y el caso de cuatro puntos críticos del corredor de la calle 25 documentado por la Alcaldía.</td></tr>
+                <tr><td>Alcance</td><td>Las cifras corresponden al conjunto de la ciudad. La información por barrio requeriría mediciones locales.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+
+        <h3>Instrumentos</h3>
+        <ul class="ticks">
+          <li>Matriz con fuente, año, indicador, valor y observaciones (<a href="#apendice-b">Apéndice B</a>).</li>
+          <li>Calculadora u hoja de cálculo para obtener porcentajes y diferencias.</li>
+          <li>Ficha de observación directa (<a href="#ficha">Apéndice A</a>).</li>
+        </ul>
+
+        <h3>Procedimiento</h3>
+        <ol class="steps">
+          <li>Se seleccionó una problemática urbana real relacionada con el manejo de residuos sólidos.</li>
+          <li>Se consultaron publicaciones de Cali Cómo Vamos y de la Alcaldía de Santiago de Cali.</li>
+          <li>Se identificaron los datos comparables de generación y aprovechamiento para 2024.</li>
+          <li>Se calculó el porcentaje aprovechado y se obtuvo por diferencia la cantidad sin aprovechamiento reportado.</li>
+          <li>Se compararon los resultados con la hipótesis inicial.</li>
+          <li>Se formularon conclusiones y recomendaciones, reconociendo las limitaciones de la información documental.</li>
+        </ol>
+        <p>Como complemento, el equipo observó un punto cercano, diligenció la ficha del Apéndice A e incorporó el registro en las evidencias.</p>
+      </div>
+    </section>
+
+    <!-- ========== 7. DESARROLLO Y EVIDENCIAS ========== -->
+    <section class="block" id="evidencias">
+      <div class="wide">
+        <span class="sec-num">7 · Desarrollo y evidencias</span>
+        <h2>El proceso, en publicaciones</h2>
+        <p class="sec-intro">Cada entrada sigue el mismo formato: título, fecha, introducción, desarrollo, evidencias, reflexión y referencias.</p>
+
+        <div class="posts">
+          <a class="post-card" href="entradas/01-el-problema.html">
+            <div class="thumb"><span class="glyph">?</span></div>
+            <div class="body"><time>3 dic 2026</time><h3>El problema: mucho residuo, poco aprovechamiento</h3><p>Contexto, situación problemática y la pregunta que guía el estudio.</p></div>
+          </a>
+          <a class="post-card" href="entradas/02-como-investigamos.html">
+            <div class="thumb"><span class="glyph">Σ</span></div>
+            <div class="body"><time>3 dic 2026</time><h3>Cómo investigamos: un estudio documental</h3><p>Tipo de estudio, muestra, instrumentos y procedimiento.</p></div>
+          </a>
+          <a class="post-card" href="entradas/03-los-numeros-de-2024.html">
+            <div class="thumb"><img src="img/figura-1-aprovechamiento.png" alt="" loading="lazy" style="object-fit:contain;background:#fff"></div>
+            <div class="body"><time>3 dic 2026</time><h3>Los números de 2024: 7,48 % aprovechado</h3><p>Datos publicados, cálculos del equipo y su interpretación.</p></div>
+          </a>
+          <a class="post-card" href="entradas/04-visita-al-canal.html">
+            <div class="thumb"><img src="img/canal-02.png" alt="" loading="lazy"></div>
+            <div class="body"><time>29 nov 2026</time><h3>Visita al canal del barrio San Judas Tadeo</h3><p>Observación directa a la altura de la calle 25, entre las carreras 39 y 50.</p></div>
+          </a>
+          <a class="post-card" href="entradas/05-hipotesis-y-propuestas.html">
+            <div class="thumb"><span class="glyph">✓</span></div>
+            <div class="body"><time>3 dic 2026</time><h3>¿Qué dicen los datos de nuestra hipótesis?</h3><p>Contrastación, conclusiones y recomendaciones.</p></div>
+          </a>
+        </div>
+
+        <h3 id="ficha">Apéndice A · Ficha de observación directa</h3>
+        <p>Observación realizada el 29 de noviembre de 2026 en el canal del barrio San Judas Tadeo, a la altura de la calle 25 desde la carrera 39 hasta la carrera 50.</p>
+
+        <figure class="apa">
+          <p class="label">Tabla A1</p>
+          <p class="title">Datos de la visita</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Aspecto</th><th>Registro del equipo</th></tr></thead>
+              <tbody>
+                <tr><td>Lugar exacto (barrio, dirección o referencia)</td><td>Canal del barrio San Judas Tadeo, a la altura de la calle 25 desde la carrera 39 hasta la carrera 50</td></tr>
+                <tr><td>Fecha</td><td>29 de noviembre del 2026</td></tr>
+                <tr><td>Hora de inicio y de finalización</td><td>10:30 a.m. a 12:30 p.m.</td></tr>
+                <tr><td>Integrantes que realizaron la observación</td><td>Tilzan Viviana Colorado · Jaminton Kamilo Montilla · Luis Miguel Satizábal · Luis Enrique Grajales</td></tr>
+                <tr><td>Condiciones del clima</td><td>Templado</td></tr>
+                <tr><td>Situación observada</td><td>Bolsas de basura en el canal de aguas, de todos los tamaños, envases plásticos y de vidrio</td></tr>
+                <tr><td>Personas o actividades posiblemente afectadas</td><td>Las personas que viven frente a estos canales, por los olores, animales, enfermedades posiblemente</td></tr>
+                <tr><td>Evidencias (fotos autorizadas, conteo o notas)</td><td>Véase la Figura A1.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+
+        <figure class="apa">
+          <p class="label">Figura A1</p>
+          <p class="title">Registro fotográfico de la observación en el canal del barrio San Judas Tadeo</p>
+          <div class="gallery">
+            <button type="button" data-lightbox data-src="img/canal-01.png" data-alt="Figura A1, foto 1: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-01.png" alt="Residuos acumulados en la orilla del canal, foto 1" loading="lazy"><span class="cap">1</span></button>
+            <button type="button" data-lightbox data-src="img/canal-02.png" data-alt="Figura A1, foto 2: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-02.png" alt="Bolsas y escombros en el talud y el agua del canal, foto 2" loading="lazy"><span class="cap">2</span></button>
+            <button type="button" data-lightbox data-src="img/canal-03.png" data-alt="Figura A1, foto 3: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-03.png" alt="Residuos flotando en el agua del canal, foto 3" loading="lazy"><span class="cap">3</span></button>
+            <button type="button" data-lightbox data-src="img/canal-04.png" data-alt="Figura A1, foto 4: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-04.png" alt="Canal con residuos en el agua y la orilla, foto 4" loading="lazy"><span class="cap">4</span></button>
+            <button type="button" data-lightbox data-src="img/canal-05.jpeg" data-alt="Figura A1, foto 5: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-05.jpeg" alt="Residuos plásticos sobre el terreno junto al canal, foto 5" loading="lazy"><span class="cap">5</span></button>
+            <button type="button" data-lightbox data-src="img/canal-06.png" data-alt="Figura A1, foto 6: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-06.png" alt="Residuos en el agua y el talud del canal, foto 6" loading="lazy"><span class="cap">6</span></button>
+            <button type="button" data-lightbox data-src="img/canal-07.png" data-alt="Figura A1, foto 7: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-07.png" alt="Residuos flotando en el cauce del canal, foto 7" loading="lazy"><span class="cap">7</span></button>
+            <button type="button" data-lightbox data-src="img/canal-08.png" data-alt="Figura A1, foto 8: residuos en el canal del barrio San Judas Tadeo"><img src="img/canal-08.png" alt="Cauce del canal con residuos, foto 8" loading="lazy"><span class="cap">8</span></button>
+          </div>
+          <p class="note">Nota. Fotografías de la visita realizada el 29 de noviembre de 2026, a la altura de la calle 25 entre las carreras 39 y 50. Haz clic en una imagen para ampliarla.</p>
+        </figure>
+
+        <figure class="apa">
+          <p class="label">Tabla A2</p>
+          <p class="title">Registro por intervalos</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Hora</th><th>Cantidad aproximada de bolsas o residuos</th><th>Tipo de residuo visible</th><th>¿Hay recipientes?</th><th>Observaciones</th></tr></thead>
+              <tbody>
+                <tr><td>10:30 a.m. a 12:30 p.m.</td><td>Alta; hay acumulaciones abundantes en varios tramos del canal (sin conteo exacto)</td><td>Bolsas de basura de todos los tamaños, envases plásticos y de vidrio, ropa</td><td>No se registró</td><td>Residuos en el canal, calle 25 entre las carreras 39 y 50 (ver Figura A1)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+        <div class="callout warn">
+          <strong>Conclusión de la observación local</strong>
+          Pendiente de redactar por el equipo. Debe limitarse al lugar y al horario observados.
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. RESULTADOS Y ANÁLISIS ========== -->
+    <section class="block" id="resultados">
+      <div class="wide">
+        <span class="sec-num">8 · Resultados y análisis</span>
+        <h2>Lo que muestran los datos</h2>
+        <p class="sec-intro">La Tabla 3 distingue los indicadores publicados por Cali Cómo Vamos (2025, p. 16) de los valores que el equipo calculó a partir de ellos.</p>
+
+        <figure class="apa">
+          <p class="label">Tabla 3</p>
+          <p class="title">Generación y aprovechamiento de residuos sólidos en Santiago de Cali durante 2024</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Indicador</th><th class="num">Resultado</th><th>Origen del valor</th></tr></thead>
+              <tbody>
+                <tr><td>Residuos sólidos generados</td><td class="num">649.006 t</td><td><span class="pill pub">Dato publicado</span></td></tr>
+                <tr><td>Residuos aprovechados</td><td class="num">48.525 t</td><td><span class="pill pub">Dato publicado</span></td></tr>
+                <tr><td>Porcentaje aprovechado</td><td class="num">7,48 %</td><td><span class="pill pub">Dato publicado</span></td></tr>
+                <tr><td>Residuos sin aprovechamiento reportado</td><td class="num">600.481 t</td><td><span class="pill calc">Cálculo</span> Diferencia entre 649.006 y 48.525 t.</td></tr>
+                <tr><td>Porcentaje sin aprovechamiento reportado</td><td class="num">92,52 %</td><td><span class="pill calc">Cálculo</span> Complemento del 7,48 % publicado.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note"><em>Nota.</em> t = toneladas. Datos de Cali Cómo Vamos (2025, p. 16) y cálculos del equipo.</p>
+        </figure>
+
+        <h3>Cálculos</h3>
+        <p>El porcentaje de aprovechamiento se obtiene al dividir las toneladas aprovechadas entre el total generado.</p>
+        <div class="formula">Porcentaje aprovechado = (48.525 ÷ 649.006) × 100 ≈ 7,48 %</div>
+        <div class="formula">Sin aprovechamiento reportado = 649.006 − 48.525 = 600.481 toneladas</div>
+        <div class="formula">Porcentaje sin aprovechamiento reportado = (600.481 ÷ 649.006) × 100 ≈ 92,52 %</div>
+
+        <div class="viz">
+          <h3>Por cada 100 toneladas generadas en Cali en 2024…</h3>
+          <div class="picto" role="img" aria-label="Cuadrícula de 100 cuadros: aproximadamente 7,48 aprovechados y 92,52 sin aprovechamiento reportado"></div>
+          <div class="legend"><span class="a">≈ 7,48 t aprovechadas</span><span class="b">≈ 92,52 t sin aprovechamiento reportado</span></div>
+          <div class="bars">
+            <div class="bar-row">
+              <div class="meta"><span>Aprovechados</span><b>48.525 t · 7,48 %</b></div>
+              <div class="track"><div class="fill g" style="--w:7.48%"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="meta"><span>Sin aprovechamiento reportado</span><b>600.481 t · 92,52 %</b></div>
+              <div class="track"><div class="fill c" style="--w:92.52%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="apa">
+          <p class="label">Figura 1</p>
+          <p class="title">Residuos aprovechados y sin aprovechamiento reportado en Cali durante 2024</p>
+          <img src="img/figura-1-aprovechamiento.png" alt="Gráfica de barras: en 2024, Cali registró 48.525 toneladas aprovechadas. La diferencia entre el total de referencia y lo aprovechado fue de 600.481 toneladas." style="background:#fff;border:1px solid var(--line);border-radius:10px">
+          <p class="note"><em>Nota.</em> Elaboración del equipo con datos de Cali Cómo Vamos (2025, p. 16). La segunda barra representa la diferencia entre el total generado y el aprovechamiento reportado.</p>
+        </figure>
+
+        <h3>Evidencia complementaria de puntos críticos</h3>
+        <p>La Alcaldía de Santiago de Cali (2025) informó el 17 de marzo sobre la recuperación de cuatro puntos críticos de arrojo clandestino en el corredor de la calle 25, entre las comunas 3 y 4. En la intervención participaron empresas prestadoras del servicio de aseo y entidades distritales. La publicación menciona residuos de construcción y demolición, residuos voluminosos y residuos mixtos. Este antecedente confirma que la disposición inadecuada es una problemática concreta que requiere acciones de recuperación y seguimiento.</p>
+
+        <h3>Análisis</h3>
+        <p>Los datos muestran una diferencia amplia entre la cantidad total de residuos generados y la cantidad aprovechada. Por cada 100 toneladas generadas en Cali durante 2024, aproximadamente 7,48 toneladas fueron aprovechadas y 92,52 toneladas no aparecen contabilizadas como aprovechadas en el indicador de Cali Cómo Vamos (2025, p. 16). Esto evidencia una oportunidad para incrementar la separación en la fuente, fortalecer la recuperación de materiales y mejorar la articulación entre ciudadanía, recicladores y operadores del servicio.</p>
+        <p>La intervención de cuatro puntos críticos en el corredor de la calle 25 (Alcaldía de Santiago de Cali, 2025) demuestra que la disposición clandestina también requiere atención territorial. No obstante, ese caso puntual no permite concluir que todos los barrios presenten el mismo comportamiento ni establecer la frecuencia de arrojo de residuos en toda la ciudad.</p>
+        <p>En relación con la pregunta de investigación, los datos permiten describir la relación entre generación y aprovechamiento. El volumen generado es considerablemente mayor que el volumen aprovechado. Sin embargo, al tratarse de cifras agregadas y de un estudio documental, no es posible demostrar que una causa específica —por ejemplo, falta de cultura ciudadana o frecuencia de recolección— explique por sí sola el resultado.</p>
+      </div>
+    </section>
+
+    <!-- ========== 9. CONCLUSIONES Y PROPUESTAS ========== -->
+    <section class="block" id="conclusiones">
+      <div class="wrap">
+        <span class="sec-num">9 · Conclusiones y propuestas</span>
+        <h2>Lo que aprendimos y lo que proponemos</h2>
+
+        <h3>Contrastación de la hipótesis</h3>
+        <p>La hipótesis plantea que fortalecer la separación en la fuente y la recuperación de materiales puede aumentar la proporción de residuos aprovechados. Los datos de 2024 muestran que el aprovechamiento fue del 7,48 % (Cali Cómo Vamos, 2025, p. 16), por lo que existe una brecha importante que hace pertinente la hipótesis. Sin embargo, la información consultada no compara distintos niveles de separación ni mide el efecto de una intervención.</p>
+        <div class="callout">
+          <strong>Veredicto</strong>
+          La hipótesis encuentra apoyo parcial como explicación posible, pero no queda comprobada causalmente.
+        </div>
+
+        <h3>Conclusiones</h3>
+        <ul class="ticks">
+          <li>En 2024, Cali aprovechó 48.525 de las 649.006 toneladas de residuos sólidos generadas, el 7,48 % del total (Cali Cómo Vamos, 2025, p. 16).</li>
+          <li>La diferencia fue de 600.481 toneladas (92,52 %). Esta cifra representa los residuos sin aprovechamiento reportado en el indicador.</li>
+          <li>La recuperación de cuatro puntos de la calle 25 mostró la necesidad de prevenir el arrojo clandestino de residuos (Alcaldía de Santiago de Cali, 2025).</li>
+          <li>La evidencia respalda la necesidad de fortalecer la separación en la fuente y el aprovechamiento, pero no permite atribuir el bajo porcentaje a una sola causa.</li>
+          <li>El apoyo a la hipótesis es parcial. Para evaluarla se necesitan observaciones de campo, mediciones repetidas y comparaciones entre sectores o periodos.</li>
+        </ul>
+
+        <h3>Propuestas y recomendaciones</h3>
+        <div class="cards">
+          <div class="card"><span class="tag">Educación</span><p>Fortalecer campañas prácticas de separación en la fuente, explicando cómo clasificar los residuos aprovechables y cómo entregarlos.</p></div>
+          <div class="card"><span class="tag">Recolección</span><p>Promover puntos de recolección selectiva y facilitar la articulación con recicladores de oficio y operadores de aseo.</p></div>
+          <div class="card"><span class="tag">Seguimiento</span><p>Realizar seguimiento periódico a los puntos críticos identificados, con registro de fecha, tipo y cantidad aproximada de residuos.</p></div>
+          <div class="card"><span class="tag">Infraestructura</span><p>Mejorar la señalización y disponibilidad de recipientes diferenciados en espacios comunitarios, educativos y comerciales.</p></div>
+          <div class="card"><span class="tag">Investigación</span><p>Desarrollar una investigación posterior que compare dos o más sectores de Cali, con observaciones en los mismos horarios y durante varios días.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 10. BIBLIOGRAFÍA ========== -->
+    <section class="block" id="bibliografia">
+      <div class="wrap">
+        <span class="sec-num">10 · Bibliografía</span>
+        <h2>Fuentes consultadas</h2>
+        <ul class="refs">
+          <li>Alcaldía de Santiago de Cali. (2025, 17 de marzo). <em>Emsirva y Alcaldía de Cali unen fuerzas para recuperar cuatro puntos críticos de arrojo clandestino de residuos en el corredor de la calle 25</em>. <a href="https://www.cali.gov.co/serviciospublicos/publicaciones/184967/emsirva-y-alcaldia-de-cali-unen-fuerzas-para-recuperar-cuatro-puntos-criticos-de-arrojo-clandestino-de-residuos-en-el-corredor-de-la-calle-25/" target="_blank" rel="noopener">https://www.cali.gov.co/serviciospublicos/publicaciones/184967/emsirva-y-alcaldia-de-cali-unen-fuerzas-para-recuperar-cuatro-puntos-criticos-de-arrojo-clandestino-de-residuos-en-el-corredor-de-la-calle-25/</a></li>
+          <li>Cali Cómo Vamos. (2025). <em>Informe de calidad de vida 2025: Cómo vamos en medio ambiente y espacio público</em>. <a href="https://www.calicomovamos.org.co/_files/ugd/ba6905_eb82275305f54bbcadb546ed81b0a29e.pdf" target="_blank" rel="noopener">https://www.calicomovamos.org.co/_files/ugd/ba6905_eb82275305f54bbcadb546ed81b0a29e.pdf</a></li>
+          <li>Díaz Rivadeneira, L. M., Perlaza Peláez, G., Duque Rodríguez, S., Ávila Rodríguez, G., Agredo Lemos, F. E., Villa Tombe, N. P., Guerrero Jaramillo, P. A., &amp; Rojas Zúñiga, C. N. (2024). <em>Análisis situacional de salud participativo-ASIS 2023</em>. Secretaría de Salud Pública de Santiago de Cali. <a href="https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/PSP/asis-cali-2023.pdf" target="_blank" rel="noopener">https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/ED/PSP/asis-cali-2023.pdf</a></li>
+        </ul>
+
+        <h3 id="apendice-b">Apéndice B · Matriz de revisión documental</h3>
+        <figure class="apa">
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>Fuente</th><th>Dato extraído</th><th>Uso en la investigación</th></tr></thead>
+              <tbody>
+                <tr><td>Cali Cómo Vamos (2025, p. 16)</td><td>649.006 t generadas y 48.525 t aprovechadas, equivalentes al 7,48 %.</td><td>Cálculo y análisis de la proporción aprovechada.</td></tr>
+                <tr><td>Alcaldía de Santiago de Cali (2025)</td><td>Intervención de cuatro puntos críticos en el corredor de la calle 25.</td><td>Evidencia complementaria de disposición inadecuada.</td></tr>
+                <tr><td>Díaz Rivadeneira et al. (2024, p. 17)</td><td>Inventario de puntos críticos por manejo inadecuado de residuos sólidos en 2023.</td><td>Contexto adicional de la problemática urbana.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note"><em>Nota.</em> t = toneladas.</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== ESPACIO DE INTERACCIÓN ========== -->
+    <section class="block comments" id="comentarios" data-key="inicio">
+      <div class="wrap">
+        <span class="sec-num">Espacio de interacción</span>
+        <h2>Comentarios, preguntas y aportes</h2>
+        <p class="sec-intro">¿Qué piensas de la brecha entre lo que Cali genera y lo que aprovecha? Déjanos tu comentario o tu pregunta.</p>
+        <form>
+          <label>Nombre
+            <input type="text" name="name" maxlength="60" required autocomplete="name">
+          </label>
+          <label>Comentario
+            <textarea name="text" rows="4" maxlength="800" required></textarea>
+          </label>
+          <button type="submit">Publicar comentario</button>
+        </form>
+        <ul class="c-list" aria-live="polite"></ul>
+        <p class="note" style="font-size:.85rem;color:var(--muted);margin-top:14px">Los comentarios se guardan solo en este navegador, porque el blog funciona sin servidor.</p>
+        <button type="button" class="linkbtn clear-comments" hidden>Borrar los comentarios de este navegador</button>
+      </div>
+    </section>
+
+    <footer class="site">
+      <div class="wrap">
+        <img src="img/logo-uniajc.png" alt="Logo UNIAJC">
+        <p>Brecha Verde · Introducción a la Ingeniería · Grupo B141A, equipo 8<br>Institución Universitaria Antonio José Camacho · Santiago de Cali</p>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<!-- Visor de fotografías -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotografías" tabindex="-1">
+  <button class="lb-btn lb-close" type="button" aria-label="Cerrar">✕</button>
+  <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">‹</button>
+  <img alt="">
+  <p></p>
+  <button class="lb-btn lb-next" type="button" aria-label="Foto siguiente">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
